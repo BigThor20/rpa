@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Firefox Rpa Challenge",
+  "Type": "App",
+  "Id": "O2_8Gvw_zEOMumVpKGAMkg",
+  "Reference": "J0Geb26Py0SXzR8G0LB4WA/O2_8Gvw_zEOMumVpKGAMkg",
+  "Created": "2025-11-12T17:02:41.6526842Z",
+  "Updated": "2025-11-12T17:02:41.6526842Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

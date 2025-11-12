@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Firefox Rpa Challenge",
+  "Type": "Screen",
+  "Id": "7IOXFj_mckCc_S7LSuiPIg",
+  "Reference": "J0Geb26Py0SXzR8G0LB4WA/7IOXFj_mckCc_S7LSuiPIg",
+  "ParentRef": "J0Geb26Py0SXzR8G0LB4WA/91A7hMeOg0aqd0bnRM-Q3A",
+  "Created": "2025-11-12T17:02:41.7534801Z",
+  "Updated": "2025-11-12T17:02:41.7534801Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
